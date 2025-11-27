@@ -1,0 +1,148 @@
+/* ======== ESTILOS GERAIS ======== */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+h2, h3 {
+    color: #333;
+}
+
+a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ======== CONTAINER PRINCIPAL ======== */
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* ======== FORMULÁRIOS ======== */
+
+form input[type="text"],
+form input[type="email"],
+form input[type="password"],
+form textarea,
+form select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+button, input[type="submit"] {
+    background: #007bff;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.2s;
+    font-size: 15px;
+}
+
+button:hover, input[type="submit"]:hover {
+    background: #0056b3;
+}
+
+/* ======== TABELA ======== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th, table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+table tr:hover {
+    background: #f1f1f1;
+}
+
+table th {
+    background: #007bff;
+    color: white;
+}
+
+/* ======== BOTÕES DE AÇÃO ======== */
+
+.btn-edit {
+    color: #28a745;
+    font-weight: bold;
+}
+
+.btn-edit:hover {
+    color: #1e7e34;
+}
+
+.btn-delete {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+.btn-delete:hover {
+    color: #b21f2d;
+}
+
+/* ======== CABEÇALHO / LINKS ======== */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.logout {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+.logout:hover {
+    color: #a1121d;
+}
+
+/* ======== MENSAGENS ======== */
+
+.msg {
+    padding: 12px;
+    background: #d4edda;
+    border-left: 5px solid #28a745;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    color: #155724;
+}
+
+/* ======== RESPONSIVIDADE ======== */
+
+@media (max-width: 600px) {
+    table th, table td {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    .container {
+        width: 95%;
+    }
+}
